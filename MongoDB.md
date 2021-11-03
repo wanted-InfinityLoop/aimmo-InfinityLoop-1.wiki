@@ -3,7 +3,7 @@
   
 
 ## MongoDB VS RDBMS구조
-|database|database|
+|MongoDB|database|
 |--|--|
 |collection|table|
 |document|record or row|
