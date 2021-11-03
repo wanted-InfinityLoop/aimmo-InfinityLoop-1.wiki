@@ -23,3 +23,39 @@
 
 ### Djongo를 프로젝트에 적용한 이유   
 짧은 기간 동안 프로젝트를 완성해야 했기 때문에 ORM을 변경하지 않고 filter등의 쿼리를 그대로 쓰기 위해 선택했다
+
+<br>
+
+### Djongo를 이용한 몽고DB 연동 과정
+
+1. 장고에 필요한 패키지 설치
+```python
+pip install djongo
+```
+
+2. MongoDB Atlas로 몽고DB 설정
+ [https://www.mongodb.com/](https://www.mongodb.com/)에서 Atlas에 MongoDB설치한다. 나의 로컬 자원이 소모되지 않고 원격 DB가 생성된다.
+
+3. settings에서 DATABASES를 설정해준다. 이미 host안에 username과 password가 담겨있기 때문에 따로 적어주지 않아도 된다
+```python
+DATABASES = {
+    "default": {
+        "ENGINE": "djongo",
+        "NAME": "Cluster0",
+        "CLIENT": {
+            "host": env('HOST'),
+            "port": 27017,
+            # "username": env('USERNAME'),
+            # "password": env('PASSWORD'),
+            "authSource": "admin",
+            "authMechanism": "SCRAM-SHA-1",
+        },
+    }
+}
+```
+
+4. 이후 migrations와 migrate를 진행한다(몽고DB는 사실 migrate가 필요없다고 한다)
+ORM을 활용해 데이터를 처리한다   
+
+<br>
+
