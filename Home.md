@@ -33,5 +33,3 @@
 <br>
 
 ## 팀원 회고
-
-[손희정 회고록](https://heejung-gjt.github.io/project1)
