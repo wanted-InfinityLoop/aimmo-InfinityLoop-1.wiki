@@ -4,7 +4,7 @@
 :bookmark_tabs: Tech
 </summary>
 <ul>
-<li> <a href=''>REST API</a></li>
+<li> <a href='https://github.com/wanted-InfinityLoop/aimmo-InfinityLoop-1/wiki/REST-API'>REST API</a></li>
 <li> <a href=''>MongoDB</a></li>
 <li> <a href=''>Swagger</a></li>
 <li> <a href=''>AWS배포</a></li>
