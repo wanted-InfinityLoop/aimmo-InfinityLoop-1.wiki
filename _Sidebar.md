@@ -7,6 +7,7 @@
 <li> <a href=''>REST API</a></li>
 <li> <a href=''>MongoDB</a></li>
 <li> <a href=''>Swagger</a></li>
+<li> <a href=''>AWS배포</a></li>
 </ul>
 </details>
 
