@@ -17,6 +17,8 @@ REST API설계시 url이 훨씬 직관적이며 간결해진다.
 
 
 > REST API 설계한 로직   
+하나의 url로 여러개의 API를 실행시킬 수 있다.   
+
 ```python
 class PostingView(View):
     '''
@@ -93,7 +95,8 @@ class PostingView(View):
             return JsonResponse({"message": "KEY_ERROR"}, status=400)
 ```
 
-> GET과 POST만으로 설계한 로직
+> GET과 POST만으로 설계한 로직   
+하나의 url = 하나의 Class로 모든 기능에 대한 url을 작성해야 한다   
 
 ```python
 class PostCreateView(View):
