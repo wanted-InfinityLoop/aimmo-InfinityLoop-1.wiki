@@ -1,4 +1,4 @@
-##  Board API 프로젝트 진행상황
+##  Board API 프로젝트 진행사항
 
 <br>
 
